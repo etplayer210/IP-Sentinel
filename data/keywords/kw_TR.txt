@@ -1,3 +1,13 @@
+test
+schools
+hospitals
+news
+fitness
+jobs
+movies
+tv diziler
+boca juniors
+batman hava durumu
 işçi
 amad diallo
 bayern vs hertha
@@ -88,13 +98,3 @@ vadeli mevduat
 aston villa fc
 muş spor
 gümüş
-el salvador
-çağatay ulusoy
-erzurumspor - göztepe
-charles leclerc
-patlama
-jennifer lawrence
-kepez belediyesi operasyon
-avrupa birliği
-esat yontunç
-gençlerbirliği - gaziantep fk
